@@ -26,8 +26,7 @@ export default function Examples(){
   }
     return (
         <Section title = "Examples" id = "examples">
-            <Tabs 
-            buttonsContainer="menu"
+            <Tabs
             buttons = {
                 <>
                     <TabButton isSelected={selectedTopic === 'components'} onClick={() => handleSelect('components')}>Components</TabButton>
