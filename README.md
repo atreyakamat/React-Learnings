@@ -54,3 +54,23 @@ Originally a personal repo, I’ve made it public to:
 | GitHub      | For version control & progress tracking |
 
 ---
+
+## 📂 What Is in This Repo
+
+| Folder | What it is |
+|---|---|
+| Root (`src/`) | A React essentials app: core concepts, and tabs that show examples of components, JSX, props and state |
+| `07-tic-tac-toe-starting-project/` | The starting point for a tic-tac-toe game. It only shows a heading so far |
+
+Both are React 19 apps built with Vite. The Redux, Next.js, Tailwind and routing practice listed above is not in this repo.
+
+## ▶️ Run It
+
+```bash
+git clone https://github.com/atreyakamat/React-Learnings.git
+cd React-Learnings
+npm install
+npm run dev
+```
+
+For the tic-tac-toe project, go into its folder first, then run the same last two commands.
